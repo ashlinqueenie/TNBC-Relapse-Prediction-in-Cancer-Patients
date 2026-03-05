@@ -1,0 +1,1001 @@
+patient_id,age,tumor_size_cm,lymph_nodes,stage,chemotherapy_type,hormone_receptor_status,ki67_index,surgery_type,outcome
+P0001,63,0.8,3,III,TC,Negative,19,Mastectomy,No Relapse
+P0002,76,2.0,3,II,CMF,Negative,69,Lumpectomy,Relapse
+P0003,53,0.6,5,II,CMF,Positive,51,Mastectomy,Relapse
+P0004,39,3.2,6,II,AC-T,Positive,49,Lumpectomy,No Relapse
+P0005,67,3.1,5,II,CMF,Positive,86,Mastectomy,Relapse
+P0006,32,5.1,0,II,FEC-D,Negative,51,Lumpectomy,Relapse
+P0007,45,2.2,11,II,TC,Positive,56,Lumpectomy,No Relapse
+P0008,63,5.0,7,III,CMF,Negative,46,Mastectomy,No Relapse
+P0009,82,5.8,12,II,FEC-D,Negative,89,Lumpectomy,No Relapse
+P0010,43,1.0,9,II,AC-T,Negative,31,Lumpectomy,No Relapse
+P0011,47,4.9,14,II,FEC-D,Positive,66,Lumpectomy,No Relapse
+P0012,35,3.7,10,II,AC-T,Positive,36,Mastectomy,No Relapse
+P0013,35,3.1,12,II,AC-T,Positive,50,Lumpectomy,Relapse
+P0014,48,2.8,6,II,TC,Negative,89,Lumpectomy,No Relapse
+P0015,77,4.8,5,II,TC,Negative,43,Mastectomy,No Relapse
+P0016,60,4.0,5,II,FEC-D,Positive,41,Mastectomy,No Relapse
+P0017,64,4.9,4,II,TC,Negative,75,Mastectomy,No Relapse
+P0018,48,5.5,5,III,TC,Negative,21,Mastectomy,No Relapse
+P0019,27,3.9,11,II,TC,Positive,49,Mastectomy,Relapse
+P0020,46,5.9,8,II,FEC-D,Positive,82,Lumpectomy,No Relapse
+P0021,77,3.8,9,III,CMF,Positive,85,Lumpectomy,No Relapse
+P0022,26,4.0,8,II,TC,Negative,82,Lumpectomy,No Relapse
+P0023,48,3.6,14,III,TC,Negative,19,Mastectomy,Relapse
+P0024,68,1.0,9,II,FEC-D,Negative,57,Lumpectomy,No Relapse
+P0025,54,4.5,7,II,CMF,Negative,29,Mastectomy,No Relapse
+P0026,62,3.5,9,II,TC,Negative,48,Mastectomy,Relapse
+P0027,26,3.0,8,II,AC-T,Positive,69,Lumpectomy,No Relapse
+P0028,84,5.5,12,III,FEC-D,Negative,75,Mastectomy,No Relapse
+P0029,45,2.1,9,II,TC,Negative,74,Mastectomy,No Relapse
+P0030,57,3.4,7,III,TC,Negative,60,Lumpectomy,No Relapse
+P0031,36,4.3,7,II,AC-T,Positive,45,Mastectomy,No Relapse
+P0032,82,4.9,0,II,AC-T,Positive,33,Mastectomy,No Relapse
+P0033,46,3.0,9,II,FEC-D,Positive,36,Lumpectomy,No Relapse
+P0034,68,5.1,10,II,FEC-D,Negative,11,Mastectomy,Relapse
+P0035,49,4.7,4,II,AC-T,Positive,40,Mastectomy,No Relapse
+P0036,73,0.9,3,III,FEC-D,Positive,66,Lumpectomy,Relapse
+P0037,51,0.8,1,III,AC-T,Positive,87,Lumpectomy,Relapse
+P0038,83,3.9,7,II,TC,Negative,75,Lumpectomy,No Relapse
+P0039,66,2.4,2,III,AC-T,Positive,38,Lumpectomy,No Relapse
+P0040,52,1.7,3,III,AC-T,Negative,24,Mastectomy,No Relapse
+P0041,84,3.7,11,III,CMF,Negative,21,Mastectomy,No Relapse
+P0042,40,2.4,6,II,AC-T,Positive,37,Lumpectomy,No Relapse
+P0043,39,3.5,9,III,AC-T,Negative,33,Mastectomy,Relapse
+P0044,71,3.0,8,II,CMF,Positive,30,Mastectomy,No Relapse
+P0045,75,3.7,1,III,FEC-D,Negative,19,Lumpectomy,No Relapse
+P0046,68,2.7,2,II,CMF,Positive,87,Lumpectomy,No Relapse
+P0047,79,4.3,3,II,TC,Positive,27,Mastectomy,No Relapse
+P0048,76,1.5,9,III,CMF,Positive,23,Lumpectomy,No Relapse
+P0049,81,4.3,0,II,TC,Negative,43,Lumpectomy,No Relapse
+P0050,27,2.8,6,III,FEC-D,Positive,67,Lumpectomy,Relapse
+P0051,61,5.3,1,III,CMF,Negative,85,Mastectomy,No Relapse
+P0052,75,3.3,4,III,CMF,Positive,31,Lumpectomy,No Relapse
+P0053,31,5.9,14,II,FEC-D,Negative,79,Mastectomy,No Relapse
+P0054,45,3.8,0,III,TC,Negative,45,Mastectomy,Relapse
+P0055,33,1.7,2,II,CMF,Positive,54,Mastectomy,No Relapse
+P0056,63,5.0,11,II,TC,Positive,45,Lumpectomy,Relapse
+P0057,42,2.4,1,III,CMF,Positive,31,Lumpectomy,No Relapse
+P0058,28,2.4,0,II,AC-T,Positive,87,Lumpectomy,No Relapse
+P0059,49,0.7,6,II,CMF,Positive,89,Lumpectomy,Relapse
+P0060,84,3.5,4,III,FEC-D,Negative,70,Lumpectomy,No Relapse
+P0061,38,3.4,0,II,FEC-D,Positive,65,Mastectomy,Relapse
+P0062,74,2.5,5,II,TC,Positive,42,Mastectomy,No Relapse
+P0063,82,5.4,4,III,CMF,Negative,54,Mastectomy,No Relapse
+P0064,33,1.2,14,II,TC,Positive,45,Lumpectomy,Relapse
+P0065,50,2.3,2,III,TC,Positive,29,Mastectomy,Relapse
+P0066,77,2.3,11,III,AC-T,Negative,27,Mastectomy,No Relapse
+P0067,26,1.0,6,III,AC-T,Positive,47,Lumpectomy,Relapse
+P0068,44,3.1,10,III,FEC-D,Positive,76,Lumpectomy,Relapse
+P0069,52,4.3,9,II,TC,Positive,32,Mastectomy,No Relapse
+P0070,71,3.3,8,II,FEC-D,Negative,25,Mastectomy,No Relapse
+P0071,84,1.4,13,III,CMF,Positive,68,Lumpectomy,No Relapse
+P0072,31,2.6,12,III,TC,Negative,78,Lumpectomy,Relapse
+P0073,68,0.5,12,II,TC,Positive,77,Lumpectomy,Relapse
+P0074,32,5.3,8,II,CMF,Negative,30,Lumpectomy,Relapse
+P0075,71,1.0,13,II,CMF,Positive,87,Mastectomy,Relapse
+P0076,59,3.8,8,II,FEC-D,Negative,87,Mastectomy,No Relapse
+P0077,38,5.9,1,III,FEC-D,Negative,79,Lumpectomy,No Relapse
+P0078,41,3.5,2,II,CMF,Negative,21,Mastectomy,Relapse
+P0079,60,5.6,6,III,FEC-D,Negative,25,Mastectomy,No Relapse
+P0080,74,1.8,4,III,CMF,Negative,23,Lumpectomy,No Relapse
+P0081,64,4.7,1,II,TC,Negative,70,Mastectomy,No Relapse
+P0082,28,3.4,2,III,TC,Positive,80,Mastectomy,No Relapse
+P0083,26,4.5,9,II,AC-T,Positive,55,Mastectomy,No Relapse
+P0084,30,0.8,5,II,TC,Negative,41,Lumpectomy,Relapse
+P0085,78,1.3,12,III,CMF,Negative,24,Lumpectomy,Relapse
+P0086,66,1.2,6,III,FEC-D,Negative,53,Mastectomy,No Relapse
+P0087,28,4.3,8,III,AC-T,Negative,26,Lumpectomy,Relapse
+P0088,78,5.1,0,II,FEC-D,Positive,50,Lumpectomy,No Relapse
+P0089,53,4.6,10,II,CMF,Negative,63,Lumpectomy,No Relapse
+P0090,42,0.7,6,III,TC,Positive,53,Mastectomy,No Relapse
+P0091,50,5.3,7,II,AC-T,Positive,14,Mastectomy,No Relapse
+P0092,68,2.4,11,II,CMF,Negative,36,Lumpectomy,No Relapse
+P0093,58,2.7,13,II,AC-T,Negative,87,Mastectomy,No Relapse
+P0094,34,1.1,2,III,AC-T,Positive,88,Mastectomy,No Relapse
+P0095,60,4.6,3,II,TC,Positive,52,Mastectomy,Relapse
+P0096,38,1.5,9,III,CMF,Negative,40,Mastectomy,No Relapse
+P0097,55,3.6,5,III,FEC-D,Negative,26,Mastectomy,Relapse
+P0098,72,5.1,9,II,AC-T,Negative,63,Lumpectomy,No Relapse
+P0099,39,1.0,6,II,AC-T,Positive,71,Mastectomy,No Relapse
+P0100,32,3.4,12,II,FEC-D,Positive,41,Mastectomy,No Relapse
+P0101,38,1.8,13,III,CMF,Negative,49,Mastectomy,No Relapse
+P0102,47,2.4,3,II,AC-T,Positive,22,Lumpectomy,No Relapse
+P0103,84,3.1,7,II,AC-T,Positive,44,Lumpectomy,No Relapse
+P0104,81,2.5,4,II,AC-T,Negative,14,Lumpectomy,Relapse
+P0105,64,4.1,0,III,CMF,Negative,82,Mastectomy,No Relapse
+P0106,45,3.1,3,II,CMF,Positive,38,Lumpectomy,No Relapse
+P0107,40,3.7,2,III,FEC-D,Positive,79,Lumpectomy,No Relapse
+P0108,69,4.6,8,III,CMF,Negative,34,Lumpectomy,No Relapse
+P0109,42,3.6,7,II,CMF,Negative,31,Lumpectomy,Relapse
+P0110,71,3.7,0,III,TC,Negative,75,Mastectomy,No Relapse
+P0111,77,3.6,10,II,FEC-D,Negative,54,Lumpectomy,No Relapse
+P0112,48,2.6,5,III,AC-T,Negative,78,Lumpectomy,No Relapse
+P0113,50,2.4,8,III,CMF,Positive,81,Mastectomy,Relapse
+P0114,49,5.4,6,III,AC-T,Positive,10,Mastectomy,No Relapse
+P0115,84,3.8,3,II,AC-T,Positive,53,Lumpectomy,No Relapse
+P0116,84,1.8,12,II,TC,Positive,84,Mastectomy,Relapse
+P0117,84,3.2,0,II,CMF,Negative,48,Lumpectomy,No Relapse
+P0118,69,2.3,11,II,FEC-D,Negative,63,Mastectomy,No Relapse
+P0119,65,5.6,1,II,CMF,Negative,84,Mastectomy,No Relapse
+P0120,53,0.5,11,II,AC-T,Positive,38,Lumpectomy,No Relapse
+P0121,39,1.7,4,II,FEC-D,Positive,63,Mastectomy,No Relapse
+P0122,69,2.5,11,II,CMF,Positive,25,Lumpectomy,No Relapse
+P0123,25,3.2,10,III,AC-T,Negative,29,Mastectomy,No Relapse
+P0124,49,5.2,4,II,AC-T,Positive,55,Lumpectomy,Relapse
+P0125,31,1.0,7,II,TC,Negative,76,Mastectomy,Relapse
+P0126,33,4.9,5,II,TC,Negative,74,Mastectomy,No Relapse
+P0127,48,0.8,7,II,TC,Negative,67,Mastectomy,No Relapse
+P0128,25,5.1,1,III,AC-T,Negative,62,Mastectomy,Relapse
+P0129,68,0.8,2,II,CMF,Negative,10,Mastectomy,No Relapse
+P0130,32,0.6,5,III,TC,Negative,75,Lumpectomy,No Relapse
+P0131,48,4.3,11,III,CMF,Positive,38,Mastectomy,Relapse
+P0132,35,6.0,12,III,TC,Negative,79,Lumpectomy,No Relapse
+P0133,75,5.4,9,III,FEC-D,Negative,17,Lumpectomy,Relapse
+P0134,41,3.7,2,III,FEC-D,Positive,38,Lumpectomy,No Relapse
+P0135,32,5.5,5,III,TC,Negative,60,Mastectomy,No Relapse
+P0136,59,0.5,5,III,AC-T,Positive,42,Lumpectomy,No Relapse
+P0137,59,5.9,1,II,TC,Positive,12,Mastectomy,Relapse
+P0138,57,3.2,6,III,TC,Positive,69,Lumpectomy,No Relapse
+P0139,83,4.5,11,II,AC-T,Negative,44,Lumpectomy,No Relapse
+P0140,29,5.0,1,III,FEC-D,Negative,78,Lumpectomy,No Relapse
+P0141,66,4.5,5,II,CMF,Positive,85,Lumpectomy,Relapse
+P0142,63,3.4,0,II,TC,Negative,29,Lumpectomy,No Relapse
+P0143,82,3.1,2,II,AC-T,Negative,82,Mastectomy,No Relapse
+P0144,65,5.1,1,II,TC,Positive,48,Lumpectomy,No Relapse
+P0145,52,1.6,6,II,AC-T,Positive,13,Lumpectomy,No Relapse
+P0146,31,5.8,13,II,CMF,Negative,28,Mastectomy,No Relapse
+P0147,33,4.4,3,II,CMF,Positive,54,Mastectomy,No Relapse
+P0148,32,1.6,7,II,FEC-D,Positive,52,Mastectomy,Relapse
+P0149,36,4.5,5,III,AC-T,Positive,22,Lumpectomy,No Relapse
+P0150,58,3.4,11,II,AC-T,Negative,22,Lumpectomy,Relapse
+P0151,57,4.4,9,II,FEC-D,Negative,69,Lumpectomy,No Relapse
+P0152,72,4.7,3,III,FEC-D,Negative,66,Lumpectomy,Relapse
+P0153,79,1.0,4,II,AC-T,Positive,61,Lumpectomy,No Relapse
+P0154,47,3.3,12,II,FEC-D,Negative,62,Lumpectomy,Relapse
+P0155,48,5.6,12,III,CMF,Positive,52,Mastectomy,No Relapse
+P0156,61,2.3,14,III,TC,Negative,81,Mastectomy,No Relapse
+P0157,59,3.8,14,II,CMF,Negative,81,Lumpectomy,Relapse
+P0158,68,2.5,8,II,FEC-D,Positive,51,Lumpectomy,Relapse
+P0159,64,3.0,6,III,AC-T,Negative,35,Lumpectomy,Relapse
+P0160,46,3.5,9,III,AC-T,Positive,32,Lumpectomy,No Relapse
+P0161,51,3.5,13,II,CMF,Negative,52,Lumpectomy,No Relapse
+P0162,59,1.6,13,III,AC-T,Negative,86,Mastectomy,No Relapse
+P0163,25,4.3,8,II,FEC-D,Positive,37,Mastectomy,Relapse
+P0164,59,1.0,6,II,CMF,Positive,18,Lumpectomy,No Relapse
+P0165,61,1.3,11,II,AC-T,Positive,29,Mastectomy,No Relapse
+P0166,71,0.5,0,III,TC,Negative,65,Lumpectomy,No Relapse
+P0167,38,1.1,11,II,TC,Negative,48,Lumpectomy,No Relapse
+P0168,27,3.1,7,III,FEC-D,Negative,60,Lumpectomy,Relapse
+P0169,25,3.8,3,II,AC-T,Positive,21,Mastectomy,Relapse
+P0170,29,4.9,2,II,FEC-D,Positive,88,Mastectomy,Relapse
+P0171,50,1.1,13,II,CMF,Positive,64,Lumpectomy,Relapse
+P0172,79,5.2,12,III,TC,Negative,87,Mastectomy,Relapse
+P0173,38,4.6,6,II,CMF,Negative,20,Mastectomy,Relapse
+P0174,63,2.7,11,II,AC-T,Positive,35,Lumpectomy,No Relapse
+P0175,51,5.6,2,III,FEC-D,Negative,51,Mastectomy,No Relapse
+P0176,33,6.0,7,II,FEC-D,Positive,36,Mastectomy,No Relapse
+P0177,39,1.6,5,III,FEC-D,Negative,20,Lumpectomy,No Relapse
+P0178,39,2.6,4,II,CMF,Negative,47,Lumpectomy,No Relapse
+P0179,50,5.6,3,III,TC,Positive,52,Mastectomy,Relapse
+P0180,66,4.5,7,II,CMF,Negative,28,Lumpectomy,No Relapse
+P0181,84,0.8,7,III,CMF,Negative,73,Mastectomy,Relapse
+P0182,37,4.8,11,II,AC-T,Positive,15,Lumpectomy,No Relapse
+P0183,75,5.1,0,II,AC-T,Positive,55,Lumpectomy,No Relapse
+P0184,56,4.6,8,II,AC-T,Negative,51,Lumpectomy,No Relapse
+P0185,63,4.9,13,II,TC,Positive,74,Lumpectomy,Relapse
+P0186,73,5.0,4,II,TC,Negative,81,Mastectomy,Relapse
+P0187,76,1.5,3,III,AC-T,Positive,68,Lumpectomy,No Relapse
+P0188,56,1.8,5,II,AC-T,Negative,61,Lumpectomy,Relapse
+P0189,28,4.0,5,III,TC,Negative,56,Lumpectomy,No Relapse
+P0190,54,5.5,1,III,FEC-D,Positive,16,Mastectomy,No Relapse
+P0191,61,2.2,7,III,TC,Negative,20,Mastectomy,No Relapse
+P0192,47,3.7,6,II,TC,Negative,70,Lumpectomy,No Relapse
+P0193,63,4.3,0,II,TC,Positive,77,Lumpectomy,No Relapse
+P0194,69,3.0,4,III,AC-T,Positive,34,Lumpectomy,Relapse
+P0195,39,4.4,11,III,FEC-D,Negative,21,Lumpectomy,No Relapse
+P0196,67,5.4,5,II,TC,Positive,35,Lumpectomy,No Relapse
+P0197,53,3.9,3,II,AC-T,Positive,21,Lumpectomy,No Relapse
+P0198,60,3.5,1,II,CMF,Negative,52,Mastectomy,Relapse
+P0199,37,2.9,12,III,CMF,Negative,60,Lumpectomy,No Relapse
+P0200,56,3.7,13,II,TC,Positive,46,Lumpectomy,No Relapse
+P0201,31,2.5,3,II,CMF,Positive,55,Lumpectomy,No Relapse
+P0202,83,2.7,0,III,FEC-D,Positive,62,Lumpectomy,No Relapse
+P0203,75,3.4,6,II,CMF,Negative,89,Lumpectomy,Relapse
+P0204,46,0.9,1,II,CMF,Negative,22,Lumpectomy,No Relapse
+P0205,52,1.8,12,III,FEC-D,Negative,63,Mastectomy,No Relapse
+P0206,26,3.5,1,III,TC,Negative,66,Mastectomy,No Relapse
+P0207,66,2.9,8,II,TC,Negative,13,Mastectomy,No Relapse
+P0208,69,2.3,4,II,FEC-D,Negative,84,Mastectomy,Relapse
+P0209,81,4.5,1,II,FEC-D,Negative,58,Mastectomy,No Relapse
+P0210,77,4.3,10,II,FEC-D,Positive,16,Mastectomy,No Relapse
+P0211,30,1.4,8,III,CMF,Positive,20,Lumpectomy,No Relapse
+P0212,52,5.3,8,II,FEC-D,Negative,63,Lumpectomy,No Relapse
+P0213,52,3.2,0,II,AC-T,Negative,54,Lumpectomy,No Relapse
+P0214,68,4.6,10,II,CMF,Negative,32,Lumpectomy,No Relapse
+P0215,68,3.7,2,II,TC,Positive,37,Lumpectomy,Relapse
+P0216,44,6.0,3,II,TC,Negative,66,Lumpectomy,No Relapse
+P0217,54,4.6,13,III,TC,Positive,35,Mastectomy,No Relapse
+P0218,35,4.4,6,II,CMF,Positive,34,Lumpectomy,No Relapse
+P0219,82,4.8,9,III,AC-T,Positive,63,Mastectomy,No Relapse
+P0220,79,1.3,3,III,FEC-D,Positive,38,Mastectomy,No Relapse
+P0221,52,1.6,1,II,FEC-D,Positive,45,Lumpectomy,No Relapse
+P0222,49,4.4,6,II,TC,Negative,23,Lumpectomy,No Relapse
+P0223,63,3.2,5,II,TC,Negative,87,Lumpectomy,Relapse
+P0224,57,4.7,2,II,CMF,Positive,44,Lumpectomy,No Relapse
+P0225,25,1.1,5,II,AC-T,Negative,39,Lumpectomy,Relapse
+P0226,81,3.5,10,II,FEC-D,Positive,26,Lumpectomy,No Relapse
+P0227,51,2.6,14,II,CMF,Positive,76,Lumpectomy,Relapse
+P0228,81,3.0,5,III,FEC-D,Negative,89,Mastectomy,No Relapse
+P0229,76,3.8,11,II,TC,Negative,39,Lumpectomy,No Relapse
+P0230,37,3.3,4,III,FEC-D,Negative,54,Lumpectomy,No Relapse
+P0231,65,3.5,3,II,AC-T,Negative,88,Mastectomy,No Relapse
+P0232,27,3.2,9,III,AC-T,Negative,60,Lumpectomy,No Relapse
+P0233,63,2.7,11,II,TC,Positive,56,Lumpectomy,Relapse
+P0234,30,4.7,14,II,AC-T,Negative,62,Mastectomy,No Relapse
+P0235,32,0.6,0,III,AC-T,Negative,73,Lumpectomy,No Relapse
+P0236,51,3.8,9,II,CMF,Negative,47,Lumpectomy,Relapse
+P0237,33,3.6,5,II,FEC-D,Positive,73,Lumpectomy,No Relapse
+P0238,61,4.4,1,III,TC,Negative,16,Lumpectomy,No Relapse
+P0239,57,3.8,12,II,TC,Positive,31,Lumpectomy,No Relapse
+P0240,75,5.0,2,II,TC,Negative,50,Lumpectomy,Relapse
+P0241,66,5.8,13,III,TC,Negative,83,Mastectomy,No Relapse
+P0242,68,2.4,7,III,TC,Positive,19,Lumpectomy,Relapse
+P0243,48,1.8,9,III,AC-T,Negative,66,Lumpectomy,Relapse
+P0244,39,2.8,13,II,CMF,Negative,16,Mastectomy,No Relapse
+P0245,83,2.1,13,III,TC,Positive,59,Mastectomy,No Relapse
+P0246,78,3.9,5,II,CMF,Negative,61,Lumpectomy,No Relapse
+P0247,56,5.5,2,III,CMF,Positive,42,Mastectomy,Relapse
+P0248,56,1.3,6,III,AC-T,Positive,10,Lumpectomy,No Relapse
+P0249,48,1.1,3,III,TC,Positive,62,Lumpectomy,No Relapse
+P0250,65,1.9,13,III,AC-T,Positive,69,Mastectomy,No Relapse
+P0251,76,4.5,8,II,TC,Positive,43,Lumpectomy,No Relapse
+P0252,73,3.8,14,III,AC-T,Negative,13,Lumpectomy,Relapse
+P0253,73,1.1,4,III,CMF,Negative,26,Mastectomy,No Relapse
+P0254,82,5.6,2,II,TC,Negative,13,Mastectomy,No Relapse
+P0255,76,4.8,1,III,FEC-D,Positive,52,Mastectomy,Relapse
+P0256,36,0.6,10,II,CMF,Positive,13,Mastectomy,Relapse
+P0257,63,4.1,1,III,FEC-D,Positive,10,Lumpectomy,Relapse
+P0258,26,4.7,2,III,CMF,Positive,80,Mastectomy,Relapse
+P0259,27,2.6,1,III,AC-T,Negative,59,Mastectomy,No Relapse
+P0260,73,0.9,13,II,TC,Negative,82,Mastectomy,No Relapse
+P0261,61,0.9,3,II,CMF,Positive,70,Mastectomy,Relapse
+P0262,73,1.1,1,II,AC-T,Positive,44,Mastectomy,Relapse
+P0263,80,5.1,9,III,TC,Negative,17,Lumpectomy,No Relapse
+P0264,41,5.5,8,II,TC,Positive,33,Mastectomy,No Relapse
+P0265,83,1.2,1,II,CMF,Positive,45,Lumpectomy,No Relapse
+P0266,73,1.8,8,III,TC,Positive,59,Mastectomy,No Relapse
+P0267,26,1.4,12,II,CMF,Negative,52,Mastectomy,No Relapse
+P0268,26,1.5,5,III,TC,Negative,36,Mastectomy,Relapse
+P0269,52,5.1,0,III,FEC-D,Positive,41,Mastectomy,Relapse
+P0270,78,2.3,3,III,AC-T,Negative,87,Mastectomy,No Relapse
+P0271,47,2.2,14,II,FEC-D,Positive,27,Mastectomy,No Relapse
+P0272,61,1.8,13,II,CMF,Positive,37,Mastectomy,No Relapse
+P0273,56,3.8,0,II,FEC-D,Negative,38,Mastectomy,No Relapse
+P0274,57,2.6,13,II,CMF,Positive,25,Lumpectomy,No Relapse
+P0275,25,4.6,5,II,TC,Positive,56,Mastectomy,Relapse
+P0276,43,1.6,13,II,TC,Negative,68,Lumpectomy,No Relapse
+P0277,26,4.8,12,III,CMF,Positive,40,Mastectomy,Relapse
+P0278,77,3.8,3,III,FEC-D,Positive,13,Lumpectomy,Relapse
+P0279,68,1.1,2,II,TC,Positive,46,Mastectomy,No Relapse
+P0280,50,2.8,2,III,AC-T,Negative,26,Mastectomy,No Relapse
+P0281,56,5.2,8,III,TC,Positive,48,Mastectomy,No Relapse
+P0282,30,5.6,5,III,AC-T,Negative,57,Lumpectomy,No Relapse
+P0283,56,3.1,8,III,FEC-D,Positive,55,Lumpectomy,Relapse
+P0284,79,3.1,12,II,AC-T,Positive,57,Lumpectomy,Relapse
+P0285,28,5.6,4,II,AC-T,Positive,48,Lumpectomy,No Relapse
+P0286,79,3.7,1,II,AC-T,Positive,13,Mastectomy,No Relapse
+P0287,35,0.7,7,II,AC-T,Negative,39,Mastectomy,No Relapse
+P0288,80,5.5,4,III,TC,Negative,39,Mastectomy,No Relapse
+P0289,83,1.9,1,III,AC-T,Positive,31,Lumpectomy,No Relapse
+P0290,41,3.7,3,II,TC,Positive,84,Mastectomy,No Relapse
+P0291,62,1.4,8,II,AC-T,Positive,75,Lumpectomy,Relapse
+P0292,48,0.7,14,III,CMF,Positive,21,Lumpectomy,No Relapse
+P0293,29,2.2,3,II,FEC-D,Positive,45,Lumpectomy,No Relapse
+P0294,76,4.8,12,II,AC-T,Positive,27,Lumpectomy,Relapse
+P0295,58,2.0,11,III,CMF,Positive,62,Lumpectomy,No Relapse
+P0296,30,1.7,11,II,AC-T,Positive,80,Mastectomy,No Relapse
+P0297,46,1.7,11,II,AC-T,Negative,10,Lumpectomy,No Relapse
+P0298,35,3.3,12,II,AC-T,Negative,67,Lumpectomy,Relapse
+P0299,72,5.9,14,III,CMF,Negative,15,Mastectomy,No Relapse
+P0300,40,3.0,13,II,FEC-D,Positive,79,Lumpectomy,Relapse
+P0301,57,3.6,3,II,CMF,Positive,53,Lumpectomy,No Relapse
+P0302,33,5.2,1,II,FEC-D,Positive,81,Mastectomy,Relapse
+P0303,84,3.4,12,II,AC-T,Negative,33,Mastectomy,Relapse
+P0304,83,1.5,11,II,TC,Positive,28,Mastectomy,No Relapse
+P0305,30,2.1,14,III,AC-T,Negative,27,Lumpectomy,No Relapse
+P0306,40,2.2,5,II,FEC-D,Positive,39,Mastectomy,Relapse
+P0307,53,2.7,12,III,CMF,Negative,51,Mastectomy,Relapse
+P0308,27,2.8,10,II,AC-T,Negative,42,Mastectomy,No Relapse
+P0309,44,4.9,13,II,CMF,Negative,83,Lumpectomy,No Relapse
+P0310,84,2.4,1,II,CMF,Positive,21,Mastectomy,No Relapse
+P0311,83,3.1,11,II,CMF,Negative,36,Lumpectomy,Relapse
+P0312,60,3.9,6,II,AC-T,Positive,48,Lumpectomy,No Relapse
+P0313,43,2.6,2,II,CMF,Positive,18,Mastectomy,Relapse
+P0314,50,5.1,14,II,CMF,Positive,30,Lumpectomy,Relapse
+P0315,27,3.7,2,III,AC-T,Positive,85,Lumpectomy,No Relapse
+P0316,43,2.1,4,II,CMF,Positive,38,Mastectomy,No Relapse
+P0317,44,4.4,2,III,AC-T,Negative,42,Lumpectomy,No Relapse
+P0318,56,3.4,1,III,FEC-D,Positive,71,Mastectomy,No Relapse
+P0319,31,3.4,9,II,FEC-D,Positive,24,Lumpectomy,No Relapse
+P0320,76,3.1,8,II,FEC-D,Positive,11,Lumpectomy,No Relapse
+P0321,65,3.2,1,II,CMF,Positive,61,Mastectomy,No Relapse
+P0322,57,4.7,13,II,TC,Positive,53,Mastectomy,Relapse
+P0323,64,1.1,10,II,TC,Negative,63,Lumpectomy,Relapse
+P0324,63,2.3,1,III,CMF,Negative,27,Lumpectomy,No Relapse
+P0325,42,0.9,12,II,TC,Positive,12,Mastectomy,No Relapse
+P0326,64,4.6,14,II,AC-T,Negative,16,Lumpectomy,Relapse
+P0327,25,2.0,7,III,TC,Negative,52,Lumpectomy,No Relapse
+P0328,35,5.4,14,II,CMF,Positive,47,Lumpectomy,Relapse
+P0329,52,3.4,8,III,CMF,Negative,46,Lumpectomy,No Relapse
+P0330,81,4.9,6,II,AC-T,Positive,67,Mastectomy,Relapse
+P0331,49,5.9,2,II,FEC-D,Negative,42,Mastectomy,No Relapse
+P0332,74,5.1,8,II,CMF,Negative,68,Mastectomy,No Relapse
+P0333,47,5.3,2,II,AC-T,Negative,20,Mastectomy,Relapse
+P0334,55,2.7,4,III,TC,Positive,77,Mastectomy,No Relapse
+P0335,54,3.5,8,II,TC,Negative,77,Mastectomy,No Relapse
+P0336,66,1.9,11,III,AC-T,Negative,31,Lumpectomy,No Relapse
+P0337,59,1.6,13,II,AC-T,Positive,75,Mastectomy,No Relapse
+P0338,31,3.3,13,II,CMF,Positive,53,Lumpectomy,No Relapse
+P0339,84,3.8,2,II,TC,Negative,15,Lumpectomy,Relapse
+P0340,40,2.4,6,II,AC-T,Positive,51,Lumpectomy,No Relapse
+P0341,50,3.6,11,III,TC,Negative,34,Mastectomy,Relapse
+P0342,72,5.4,0,II,AC-T,Negative,66,Lumpectomy,Relapse
+P0343,81,3.6,3,II,TC,Positive,64,Mastectomy,Relapse
+P0344,76,4.5,3,II,FEC-D,Positive,25,Lumpectomy,No Relapse
+P0345,84,4.9,6,II,CMF,Positive,23,Lumpectomy,No Relapse
+P0346,73,5.9,7,II,TC,Negative,48,Mastectomy,Relapse
+P0347,26,3.8,0,II,FEC-D,Positive,37,Lumpectomy,Relapse
+P0348,25,4.9,4,III,TC,Negative,60,Lumpectomy,No Relapse
+P0349,72,5.8,6,II,TC,Positive,58,Lumpectomy,Relapse
+P0350,36,5.7,11,II,FEC-D,Negative,18,Lumpectomy,Relapse
+P0351,29,1.3,3,II,TC,Positive,67,Mastectomy,Relapse
+P0352,61,2.7,12,II,TC,Negative,54,Lumpectomy,No Relapse
+P0353,56,2.3,3,III,CMF,Positive,31,Lumpectomy,No Relapse
+P0354,83,1.0,3,II,FEC-D,Negative,41,Mastectomy,No Relapse
+P0355,79,4.0,11,II,FEC-D,Positive,78,Lumpectomy,No Relapse
+P0356,33,4.5,5,III,AC-T,Positive,78,Lumpectomy,No Relapse
+P0357,65,5.2,6,II,TC,Negative,51,Lumpectomy,No Relapse
+P0358,59,1.2,1,II,CMF,Positive,62,Lumpectomy,No Relapse
+P0359,43,5.3,14,III,TC,Negative,68,Mastectomy,No Relapse
+P0360,72,4.0,4,III,TC,Negative,83,Lumpectomy,Relapse
+P0361,40,4.4,3,III,AC-T,Positive,48,Mastectomy,Relapse
+P0362,27,5.5,14,II,TC,Negative,24,Lumpectomy,No Relapse
+P0363,44,3.9,13,II,CMF,Positive,80,Lumpectomy,No Relapse
+P0364,48,2.3,12,II,CMF,Positive,38,Lumpectomy,No Relapse
+P0365,78,5.0,2,II,AC-T,Negative,12,Mastectomy,No Relapse
+P0366,80,2.5,6,III,TC,Positive,19,Lumpectomy,No Relapse
+P0367,57,0.7,10,II,CMF,Negative,38,Lumpectomy,Relapse
+P0368,48,5.1,11,III,TC,Negative,88,Mastectomy,No Relapse
+P0369,76,2.4,5,III,TC,Positive,44,Mastectomy,No Relapse
+P0370,35,4.8,13,II,TC,Positive,15,Mastectomy,No Relapse
+P0371,73,2.5,6,II,AC-T,Negative,21,Mastectomy,No Relapse
+P0372,32,5.2,4,III,TC,Negative,47,Lumpectomy,No Relapse
+P0373,60,1.7,12,II,CMF,Positive,86,Lumpectomy,Relapse
+P0374,62,5.9,5,III,TC,Positive,28,Lumpectomy,No Relapse
+P0375,64,4.8,4,II,CMF,Positive,76,Lumpectomy,Relapse
+P0376,44,1.1,13,II,TC,Positive,17,Mastectomy,No Relapse
+P0377,59,3.6,6,II,CMF,Negative,17,Lumpectomy,No Relapse
+P0378,72,5.9,1,III,CMF,Positive,56,Lumpectomy,No Relapse
+P0379,49,3.1,13,II,TC,Negative,13,Lumpectomy,No Relapse
+P0380,59,1.5,10,III,TC,Negative,60,Lumpectomy,No Relapse
+P0381,49,3.2,4,II,CMF,Positive,76,Mastectomy,No Relapse
+P0382,53,3.3,5,III,FEC-D,Negative,54,Lumpectomy,No Relapse
+P0383,42,4.6,5,III,AC-T,Positive,17,Lumpectomy,No Relapse
+P0384,70,4.3,14,II,FEC-D,Negative,25,Lumpectomy,No Relapse
+P0385,42,2.7,4,II,FEC-D,Positive,86,Mastectomy,No Relapse
+P0386,26,1.7,9,III,TC,Negative,76,Mastectomy,Relapse
+P0387,78,4.0,6,II,AC-T,Negative,18,Lumpectomy,No Relapse
+P0388,59,2.8,9,III,FEC-D,Positive,69,Lumpectomy,No Relapse
+P0389,40,1.2,7,II,TC,Positive,87,Lumpectomy,Relapse
+P0390,65,5.5,6,III,FEC-D,Negative,86,Mastectomy,Relapse
+P0391,60,4.3,4,III,FEC-D,Negative,80,Lumpectomy,Relapse
+P0392,57,4.3,0,III,TC,Positive,24,Lumpectomy,No Relapse
+P0393,28,5.0,12,II,TC,Negative,80,Lumpectomy,No Relapse
+P0394,57,3.4,4,II,TC,Positive,50,Mastectomy,No Relapse
+P0395,38,5.0,9,II,AC-T,Negative,31,Lumpectomy,Relapse
+P0396,45,3.2,1,II,FEC-D,Positive,33,Lumpectomy,No Relapse
+P0397,72,0.9,12,II,TC,Negative,53,Mastectomy,Relapse
+P0398,44,2.7,4,II,CMF,Positive,10,Mastectomy,No Relapse
+P0399,80,3.2,4,III,FEC-D,Positive,19,Lumpectomy,No Relapse
+P0400,32,4.5,1,II,CMF,Negative,89,Mastectomy,Relapse
+P0401,31,1.1,4,II,AC-T,Positive,81,Lumpectomy,No Relapse
+P0402,27,1.3,12,III,TC,Negative,65,Mastectomy,Relapse
+P0403,41,2.0,3,II,CMF,Positive,59,Mastectomy,No Relapse
+P0404,57,2.0,0,II,AC-T,Positive,21,Lumpectomy,No Relapse
+P0405,72,4.5,2,III,TC,Positive,69,Lumpectomy,No Relapse
+P0406,36,1.9,0,III,CMF,Negative,35,Lumpectomy,Relapse
+P0407,83,4.0,11,II,CMF,Positive,87,Mastectomy,Relapse
+P0408,75,3.2,10,II,AC-T,Negative,50,Lumpectomy,No Relapse
+P0409,46,3.7,14,III,TC,Positive,45,Lumpectomy,Relapse
+P0410,79,5.1,4,II,TC,Negative,32,Lumpectomy,No Relapse
+P0411,46,2.7,3,II,CMF,Negative,52,Lumpectomy,No Relapse
+P0412,70,4.7,6,II,CMF,Negative,15,Lumpectomy,Relapse
+P0413,54,2.8,4,II,CMF,Positive,78,Mastectomy,Relapse
+P0414,62,2.4,9,II,TC,Negative,52,Lumpectomy,No Relapse
+P0415,62,5.8,13,II,AC-T,Positive,34,Lumpectomy,No Relapse
+P0416,69,1.5,3,III,AC-T,Negative,27,Mastectomy,No Relapse
+P0417,75,1.0,1,III,TC,Negative,71,Lumpectomy,No Relapse
+P0418,78,4.7,3,II,FEC-D,Negative,22,Lumpectomy,No Relapse
+P0419,32,0.9,11,III,AC-T,Negative,52,Lumpectomy,Relapse
+P0420,51,5.1,1,III,CMF,Positive,87,Lumpectomy,No Relapse
+P0421,51,2.9,7,II,FEC-D,Negative,37,Lumpectomy,No Relapse
+P0422,58,5.5,2,II,FEC-D,Negative,27,Mastectomy,Relapse
+P0423,45,4.5,8,III,AC-T,Positive,68,Mastectomy,Relapse
+P0424,54,3.9,12,II,FEC-D,Negative,69,Mastectomy,Relapse
+P0425,57,5.7,3,III,FEC-D,Negative,72,Lumpectomy,Relapse
+P0426,52,2.7,12,II,AC-T,Negative,66,Mastectomy,No Relapse
+P0427,71,5.7,5,III,AC-T,Negative,60,Lumpectomy,No Relapse
+P0428,57,1.2,9,II,FEC-D,Positive,65,Lumpectomy,Relapse
+P0429,29,3.2,4,II,CMF,Positive,36,Lumpectomy,No Relapse
+P0430,84,2.0,9,III,TC,Negative,41,Mastectomy,No Relapse
+P0431,72,3.5,12,II,FEC-D,Positive,18,Mastectomy,No Relapse
+P0432,43,1.4,0,II,FEC-D,Positive,77,Mastectomy,No Relapse
+P0433,28,5.1,8,II,CMF,Negative,55,Lumpectomy,Relapse
+P0434,59,5.2,0,II,FEC-D,Positive,76,Mastectomy,No Relapse
+P0435,73,5.8,7,II,FEC-D,Negative,35,Lumpectomy,No Relapse
+P0436,41,1.4,8,III,TC,Positive,17,Mastectomy,Relapse
+P0437,68,3.9,8,II,TC,Positive,15,Mastectomy,Relapse
+P0438,52,3.1,0,III,TC,Positive,89,Lumpectomy,Relapse
+P0439,54,2.4,1,III,AC-T,Negative,33,Lumpectomy,Relapse
+P0440,53,2.4,11,III,AC-T,Positive,57,Mastectomy,No Relapse
+P0441,70,2.8,12,II,TC,Negative,54,Mastectomy,No Relapse
+P0442,77,4.4,0,III,TC,Negative,22,Mastectomy,No Relapse
+P0443,30,3.8,9,II,AC-T,Positive,78,Lumpectomy,No Relapse
+P0444,59,3.0,1,III,CMF,Negative,34,Lumpectomy,No Relapse
+P0445,84,0.9,9,III,FEC-D,Positive,29,Mastectomy,No Relapse
+P0446,65,0.9,11,III,FEC-D,Negative,75,Mastectomy,No Relapse
+P0447,61,0.5,7,II,TC,Negative,83,Lumpectomy,Relapse
+P0448,48,5.8,4,III,CMF,Positive,54,Mastectomy,No Relapse
+P0449,53,0.5,11,II,AC-T,Positive,56,Lumpectomy,No Relapse
+P0450,73,1.1,10,III,TC,Positive,72,Lumpectomy,Relapse
+P0451,70,2.2,6,III,CMF,Positive,85,Lumpectomy,No Relapse
+P0452,77,4.9,1,II,CMF,Negative,86,Lumpectomy,No Relapse
+P0453,55,5.8,7,III,CMF,Negative,64,Lumpectomy,No Relapse
+P0454,59,4.8,10,II,AC-T,Negative,84,Lumpectomy,No Relapse
+P0455,84,4.3,5,II,AC-T,Positive,28,Mastectomy,No Relapse
+P0456,57,3.4,7,II,FEC-D,Negative,44,Lumpectomy,No Relapse
+P0457,76,1.0,0,II,FEC-D,Positive,62,Lumpectomy,No Relapse
+P0458,45,5.8,14,III,CMF,Negative,35,Mastectomy,No Relapse
+P0459,56,4.7,0,II,CMF,Positive,23,Lumpectomy,No Relapse
+P0460,47,4.0,11,II,AC-T,Negative,54,Mastectomy,No Relapse
+P0461,57,4.7,6,III,FEC-D,Negative,53,Lumpectomy,No Relapse
+P0462,27,4.5,7,III,CMF,Positive,74,Mastectomy,No Relapse
+P0463,42,4.0,12,III,FEC-D,Negative,60,Mastectomy,No Relapse
+P0464,49,5.9,2,III,FEC-D,Positive,52,Lumpectomy,Relapse
+P0465,66,5.5,4,III,CMF,Negative,32,Lumpectomy,Relapse
+P0466,55,4.1,11,II,AC-T,Negative,65,Lumpectomy,Relapse
+P0467,78,4.3,0,II,CMF,Positive,28,Lumpectomy,No Relapse
+P0468,82,0.8,6,III,CMF,Positive,85,Mastectomy,Relapse
+P0469,27,4.2,4,II,FEC-D,Negative,64,Mastectomy,Relapse
+P0470,64,0.7,7,III,CMF,Negative,69,Mastectomy,No Relapse
+P0471,70,3.7,12,II,AC-T,Negative,68,Lumpectomy,No Relapse
+P0472,48,6.0,7,II,CMF,Negative,42,Mastectomy,No Relapse
+P0473,74,3.6,8,II,AC-T,Negative,28,Lumpectomy,Relapse
+P0474,56,3.1,6,III,AC-T,Negative,37,Lumpectomy,No Relapse
+P0475,71,2.2,10,II,FEC-D,Positive,61,Mastectomy,No Relapse
+P0476,46,1.2,0,III,TC,Positive,58,Lumpectomy,No Relapse
+P0477,47,4.5,12,II,TC,Positive,46,Mastectomy,No Relapse
+P0478,26,1.6,2,II,FEC-D,Negative,35,Lumpectomy,No Relapse
+P0479,51,1.1,7,III,CMF,Negative,49,Mastectomy,Relapse
+P0480,66,2.8,2,III,FEC-D,Negative,89,Lumpectomy,Relapse
+P0481,26,4.9,7,II,AC-T,Positive,47,Mastectomy,Relapse
+P0482,50,4.6,0,III,TC,Positive,86,Mastectomy,No Relapse
+P0483,41,0.8,4,II,FEC-D,Negative,63,Lumpectomy,No Relapse
+P0484,64,3.0,3,II,CMF,Negative,31,Lumpectomy,No Relapse
+P0485,57,3.4,4,II,FEC-D,Positive,25,Mastectomy,Relapse
+P0486,33,4.0,7,III,TC,Positive,37,Lumpectomy,No Relapse
+P0487,67,4.1,9,III,FEC-D,Positive,44,Lumpectomy,No Relapse
+P0488,78,2.5,14,II,FEC-D,Negative,69,Lumpectomy,No Relapse
+P0489,72,3.6,13,III,TC,Negative,54,Mastectomy,No Relapse
+P0490,63,3.1,3,II,AC-T,Negative,55,Mastectomy,Relapse
+P0491,53,5.4,10,II,AC-T,Positive,81,Lumpectomy,No Relapse
+P0492,66,3.4,3,II,TC,Positive,64,Lumpectomy,No Relapse
+P0493,79,2.9,14,II,FEC-D,Negative,35,Mastectomy,Relapse
+P0494,50,2.7,2,II,TC,Negative,34,Lumpectomy,Relapse
+P0495,59,3.6,6,II,AC-T,Positive,74,Mastectomy,No Relapse
+P0496,74,4.9,2,III,CMF,Negative,15,Lumpectomy,No Relapse
+P0497,49,3.5,11,II,FEC-D,Positive,32,Lumpectomy,No Relapse
+P0498,48,4.1,2,II,AC-T,Positive,73,Lumpectomy,Relapse
+P0499,37,4.6,10,II,FEC-D,Negative,52,Mastectomy,No Relapse
+P0500,84,3.4,9,II,TC,Positive,32,Mastectomy,No Relapse
+P0501,82,2.8,4,II,CMF,Negative,39,Mastectomy,No Relapse
+P0502,31,5.3,4,III,TC,Positive,86,Mastectomy,No Relapse
+P0503,81,2.8,13,II,CMF,Positive,27,Lumpectomy,Relapse
+P0504,60,3.0,5,III,FEC-D,Negative,88,Lumpectomy,No Relapse
+P0505,69,5.9,7,III,FEC-D,Positive,30,Mastectomy,No Relapse
+P0506,44,0.5,9,II,TC,Negative,66,Lumpectomy,No Relapse
+P0507,25,1.5,5,III,CMF,Negative,32,Lumpectomy,No Relapse
+P0508,32,2.6,14,II,CMF,Positive,54,Mastectomy,No Relapse
+P0509,70,5.6,11,III,FEC-D,Negative,53,Lumpectomy,No Relapse
+P0510,40,0.9,0,II,TC,Negative,56,Lumpectomy,No Relapse
+P0511,38,0.6,14,II,CMF,Negative,49,Mastectomy,No Relapse
+P0512,36,0.8,7,II,FEC-D,Negative,60,Lumpectomy,No Relapse
+P0513,75,1.0,7,II,AC-T,Negative,51,Lumpectomy,No Relapse
+P0514,47,0.7,8,II,TC,Negative,16,Lumpectomy,No Relapse
+P0515,39,3.1,8,II,AC-T,Positive,59,Mastectomy,No Relapse
+P0516,52,3.7,1,II,TC,Negative,57,Mastectomy,Relapse
+P0517,58,2.0,14,III,FEC-D,Positive,15,Lumpectomy,No Relapse
+P0518,26,2.7,1,III,CMF,Positive,18,Lumpectomy,Relapse
+P0519,56,1.0,2,II,CMF,Negative,66,Lumpectomy,No Relapse
+P0520,47,2.4,0,II,CMF,Positive,40,Mastectomy,No Relapse
+P0521,46,3.4,3,III,TC,Positive,30,Mastectomy,No Relapse
+P0522,75,4.5,13,III,FEC-D,Negative,49,Mastectomy,No Relapse
+P0523,49,0.5,3,III,AC-T,Negative,54,Lumpectomy,No Relapse
+P0524,82,3.1,13,II,FEC-D,Negative,86,Lumpectomy,No Relapse
+P0525,46,2.1,8,II,AC-T,Positive,58,Lumpectomy,Relapse
+P0526,82,5.2,8,II,TC,Positive,29,Lumpectomy,No Relapse
+P0527,82,4.4,8,II,TC,Negative,26,Lumpectomy,Relapse
+P0528,46,3.7,9,III,AC-T,Negative,37,Mastectomy,No Relapse
+P0529,73,2.0,6,III,AC-T,Positive,50,Lumpectomy,No Relapse
+P0530,76,5.5,13,II,AC-T,Positive,75,Lumpectomy,No Relapse
+P0531,66,0.7,14,III,FEC-D,Positive,34,Lumpectomy,Relapse
+P0532,30,1.1,1,II,AC-T,Positive,67,Mastectomy,Relapse
+P0533,39,2.7,9,II,TC,Negative,50,Lumpectomy,No Relapse
+P0534,78,1.2,4,II,TC,Positive,15,Mastectomy,No Relapse
+P0535,67,5.8,3,III,CMF,Positive,84,Mastectomy,No Relapse
+P0536,84,4.9,11,II,AC-T,Positive,47,Mastectomy,No Relapse
+P0537,61,1.9,10,III,FEC-D,Positive,15,Mastectomy,No Relapse
+P0538,57,3.7,7,III,FEC-D,Negative,54,Mastectomy,Relapse
+P0539,32,5.9,1,II,FEC-D,Negative,84,Lumpectomy,No Relapse
+P0540,77,5.4,5,II,CMF,Positive,23,Lumpectomy,No Relapse
+P0541,84,3.8,12,III,TC,Positive,75,Mastectomy,Relapse
+P0542,68,5.5,4,II,FEC-D,Negative,49,Mastectomy,No Relapse
+P0543,68,5.9,14,III,TC,Negative,12,Mastectomy,Relapse
+P0544,29,4.6,11,III,CMF,Positive,33,Lumpectomy,No Relapse
+P0545,63,0.9,1,II,AC-T,Positive,28,Lumpectomy,Relapse
+P0546,28,2.7,10,II,AC-T,Negative,27,Mastectomy,No Relapse
+P0547,30,5.1,9,III,AC-T,Negative,73,Lumpectomy,Relapse
+P0548,69,1.8,14,III,FEC-D,Negative,44,Lumpectomy,No Relapse
+P0549,56,5.1,0,II,AC-T,Negative,71,Mastectomy,No Relapse
+P0550,76,1.2,7,II,FEC-D,Negative,10,Mastectomy,No Relapse
+P0551,54,0.8,1,II,CMF,Negative,34,Lumpectomy,No Relapse
+P0552,71,2.6,6,III,CMF,Positive,54,Lumpectomy,No Relapse
+P0553,59,0.7,8,III,FEC-D,Negative,58,Lumpectomy,Relapse
+P0554,79,5.8,8,III,TC,Negative,25,Mastectomy,No Relapse
+P0555,64,5.0,7,II,AC-T,Negative,28,Mastectomy,Relapse
+P0556,76,4.9,10,II,AC-T,Negative,32,Mastectomy,No Relapse
+P0557,40,4.0,13,III,AC-T,Positive,34,Lumpectomy,No Relapse
+P0558,37,1.7,11,II,FEC-D,Positive,25,Lumpectomy,No Relapse
+P0559,74,3.4,9,II,CMF,Negative,63,Mastectomy,No Relapse
+P0560,84,3.8,8,II,AC-T,Positive,82,Lumpectomy,Relapse
+P0561,66,3.4,1,III,CMF,Positive,10,Mastectomy,Relapse
+P0562,54,1.9,5,III,AC-T,Positive,51,Lumpectomy,Relapse
+P0563,43,3.3,3,II,AC-T,Positive,28,Mastectomy,No Relapse
+P0564,41,3.2,13,II,FEC-D,Positive,43,Lumpectomy,Relapse
+P0565,80,6.0,3,III,TC,Positive,89,Lumpectomy,Relapse
+P0566,43,5.4,4,III,FEC-D,Negative,64,Mastectomy,No Relapse
+P0567,52,3.0,11,II,AC-T,Negative,27,Mastectomy,No Relapse
+P0568,82,3.9,2,II,AC-T,Negative,43,Mastectomy,No Relapse
+P0569,79,4.6,13,II,TC,Negative,54,Mastectomy,No Relapse
+P0570,50,0.7,0,III,CMF,Negative,15,Mastectomy,Relapse
+P0571,61,5.4,7,II,CMF,Positive,30,Lumpectomy,No Relapse
+P0572,50,5.2,4,II,AC-T,Negative,79,Mastectomy,No Relapse
+P0573,77,3.0,2,III,CMF,Negative,57,Mastectomy,Relapse
+P0574,47,2.7,9,III,AC-T,Positive,48,Mastectomy,Relapse
+P0575,33,2.0,13,II,TC,Positive,40,Mastectomy,No Relapse
+P0576,36,3.1,6,III,TC,Negative,19,Mastectomy,No Relapse
+P0577,77,0.7,6,II,AC-T,Positive,39,Lumpectomy,Relapse
+P0578,25,5.2,0,II,TC,Positive,27,Mastectomy,No Relapse
+P0579,82,0.7,11,II,FEC-D,Positive,69,Mastectomy,No Relapse
+P0580,82,2.3,8,III,FEC-D,Positive,82,Mastectomy,No Relapse
+P0581,25,5.6,14,II,TC,Negative,24,Lumpectomy,No Relapse
+P0582,71,4.5,1,III,AC-T,Positive,13,Lumpectomy,No Relapse
+P0583,58,2.0,4,III,AC-T,Negative,72,Mastectomy,No Relapse
+P0584,56,1.9,12,III,TC,Negative,49,Mastectomy,No Relapse
+P0585,78,0.5,13,III,CMF,Positive,18,Lumpectomy,No Relapse
+P0586,72,4.3,4,III,FEC-D,Positive,18,Lumpectomy,No Relapse
+P0587,49,0.8,13,II,CMF,Positive,35,Lumpectomy,No Relapse
+P0588,64,3.4,7,II,AC-T,Negative,13,Mastectomy,No Relapse
+P0589,69,5.8,13,III,AC-T,Positive,25,Mastectomy,No Relapse
+P0590,77,1.1,7,II,CMF,Positive,24,Lumpectomy,Relapse
+P0591,25,5.4,13,III,TC,Positive,61,Mastectomy,No Relapse
+P0592,40,6.0,6,III,CMF,Positive,78,Lumpectomy,No Relapse
+P0593,63,0.8,6,II,CMF,Positive,14,Lumpectomy,No Relapse
+P0594,29,5.4,11,III,FEC-D,Negative,29,Lumpectomy,Relapse
+P0595,46,3.3,10,II,FEC-D,Positive,88,Mastectomy,No Relapse
+P0596,53,5.5,5,II,CMF,Positive,27,Lumpectomy,No Relapse
+P0597,79,3.6,5,II,CMF,Positive,11,Lumpectomy,Relapse
+P0598,27,4.1,10,II,AC-T,Negative,22,Mastectomy,No Relapse
+P0599,36,3.5,8,III,FEC-D,Positive,13,Lumpectomy,Relapse
+P0600,50,5.3,5,III,FEC-D,Negative,51,Mastectomy,Relapse
+P0601,40,4.5,11,III,AC-T,Negative,83,Lumpectomy,No Relapse
+P0602,75,3.4,12,II,TC,Positive,70,Mastectomy,No Relapse
+P0603,61,5.3,12,II,FEC-D,Positive,17,Lumpectomy,No Relapse
+P0604,46,1.8,1,III,FEC-D,Positive,76,Lumpectomy,Relapse
+P0605,81,1.4,1,II,TC,Negative,72,Lumpectomy,No Relapse
+P0606,53,1.4,12,III,FEC-D,Negative,18,Lumpectomy,Relapse
+P0607,38,2.3,4,III,FEC-D,Negative,20,Lumpectomy,Relapse
+P0608,52,1.8,14,III,TC,Negative,51,Mastectomy,Relapse
+P0609,29,5.6,3,III,TC,Negative,22,Mastectomy,No Relapse
+P0610,71,1.1,10,II,CMF,Negative,45,Lumpectomy,No Relapse
+P0611,73,4.3,1,III,AC-T,Positive,22,Lumpectomy,No Relapse
+P0612,54,1.5,14,II,AC-T,Positive,21,Lumpectomy,No Relapse
+P0613,70,5.3,14,III,TC,Negative,46,Mastectomy,Relapse
+P0614,76,5.8,2,II,TC,Positive,83,Mastectomy,No Relapse
+P0615,29,3.1,6,III,FEC-D,Positive,82,Lumpectomy,No Relapse
+P0616,36,5.3,7,III,CMF,Negative,61,Mastectomy,No Relapse
+P0617,40,0.5,11,II,CMF,Negative,80,Lumpectomy,Relapse
+P0618,50,5.0,12,II,TC,Positive,11,Lumpectomy,No Relapse
+P0619,50,1.8,5,III,FEC-D,Negative,65,Lumpectomy,No Relapse
+P0620,72,5.5,10,II,FEC-D,Negative,69,Mastectomy,No Relapse
+P0621,45,0.5,4,II,AC-T,Positive,32,Lumpectomy,No Relapse
+P0622,63,3.6,12,II,AC-T,Negative,49,Lumpectomy,Relapse
+P0623,60,4.7,0,II,FEC-D,Positive,73,Lumpectomy,No Relapse
+P0624,57,1.9,7,III,AC-T,Positive,32,Mastectomy,Relapse
+P0625,54,1.6,2,II,TC,Positive,38,Mastectomy,No Relapse
+P0626,61,1.0,14,II,FEC-D,Positive,87,Mastectomy,No Relapse
+P0627,47,2.3,5,II,AC-T,Positive,60,Lumpectomy,Relapse
+P0628,82,3.6,2,II,CMF,Negative,78,Mastectomy,No Relapse
+P0629,34,1.1,6,II,FEC-D,Negative,40,Lumpectomy,No Relapse
+P0630,78,2.6,12,II,FEC-D,Negative,59,Mastectomy,Relapse
+P0631,29,0.5,13,II,CMF,Negative,29,Lumpectomy,No Relapse
+P0632,60,5.0,6,II,TC,Positive,64,Mastectomy,Relapse
+P0633,58,1.2,11,III,CMF,Positive,11,Lumpectomy,No Relapse
+P0634,76,2.1,14,II,FEC-D,Negative,34,Mastectomy,No Relapse
+P0635,55,0.6,8,III,TC,Positive,22,Mastectomy,No Relapse
+P0636,34,2.9,4,II,AC-T,Negative,79,Mastectomy,No Relapse
+P0637,82,5.1,14,II,AC-T,Negative,76,Lumpectomy,No Relapse
+P0638,43,2.7,7,III,AC-T,Negative,67,Mastectomy,No Relapse
+P0639,82,1.5,9,II,FEC-D,Positive,84,Mastectomy,Relapse
+P0640,56,4.6,9,III,CMF,Positive,73,Mastectomy,No Relapse
+P0641,25,4.8,7,III,TC,Positive,78,Mastectomy,No Relapse
+P0642,80,1.5,0,II,AC-T,Positive,68,Lumpectomy,Relapse
+P0643,29,4.7,11,III,TC,Negative,69,Mastectomy,No Relapse
+P0644,69,5.7,4,III,FEC-D,Positive,71,Lumpectomy,No Relapse
+P0645,28,1.4,2,II,AC-T,Positive,25,Lumpectomy,No Relapse
+P0646,40,4.7,0,II,FEC-D,Positive,77,Lumpectomy,Relapse
+P0647,48,4.4,3,II,CMF,Negative,24,Lumpectomy,Relapse
+P0648,40,3.1,7,III,FEC-D,Negative,64,Mastectomy,Relapse
+P0649,79,0.8,2,III,FEC-D,Positive,44,Lumpectomy,No Relapse
+P0650,26,0.9,9,III,CMF,Positive,64,Lumpectomy,Relapse
+P0651,73,5.2,1,III,TC,Positive,23,Lumpectomy,No Relapse
+P0652,52,5.9,10,II,CMF,Positive,58,Lumpectomy,Relapse
+P0653,56,4.2,8,II,CMF,Negative,16,Mastectomy,No Relapse
+P0654,51,3.0,9,III,FEC-D,Positive,39,Mastectomy,No Relapse
+P0655,44,4.1,4,II,TC,Positive,58,Lumpectomy,No Relapse
+P0656,48,3.8,13,III,AC-T,Positive,25,Lumpectomy,Relapse
+P0657,36,2.6,6,II,CMF,Negative,60,Lumpectomy,No Relapse
+P0658,74,0.9,10,II,TC,Negative,81,Mastectomy,Relapse
+P0659,59,5.0,10,III,CMF,Positive,89,Mastectomy,No Relapse
+P0660,84,2.5,1,III,CMF,Positive,51,Mastectomy,No Relapse
+P0661,57,5.0,8,II,CMF,Positive,26,Mastectomy,Relapse
+P0662,57,1.9,12,III,CMF,Positive,72,Mastectomy,No Relapse
+P0663,75,0.5,8,II,FEC-D,Positive,54,Lumpectomy,No Relapse
+P0664,67,1.4,3,III,TC,Negative,86,Mastectomy,Relapse
+P0665,61,3.1,3,III,TC,Negative,16,Mastectomy,No Relapse
+P0666,36,5.7,5,III,TC,Negative,36,Lumpectomy,Relapse
+P0667,27,1.1,9,III,CMF,Positive,19,Mastectomy,No Relapse
+P0668,25,5.2,9,II,FEC-D,Negative,43,Mastectomy,No Relapse
+P0669,57,3.4,9,II,CMF,Negative,45,Mastectomy,Relapse
+P0670,64,5.0,5,III,CMF,Negative,34,Lumpectomy,No Relapse
+P0671,34,2.1,11,II,TC,Positive,15,Mastectomy,No Relapse
+P0672,67,5.1,0,III,CMF,Positive,33,Lumpectomy,No Relapse
+P0673,68,4.8,13,II,AC-T,Negative,27,Lumpectomy,No Relapse
+P0674,53,1.8,13,III,CMF,Positive,15,Mastectomy,No Relapse
+P0675,37,1.2,8,III,AC-T,Negative,38,Mastectomy,No Relapse
+P0676,36,5.3,1,III,CMF,Negative,34,Mastectomy,No Relapse
+P0677,55,5.8,4,II,FEC-D,Negative,64,Mastectomy,No Relapse
+P0678,70,0.7,8,III,FEC-D,Negative,55,Lumpectomy,No Relapse
+P0679,26,4.5,3,II,TC,Positive,33,Mastectomy,No Relapse
+P0680,75,5.5,10,II,CMF,Positive,84,Lumpectomy,No Relapse
+P0681,74,5.2,2,III,AC-T,Positive,35,Lumpectomy,No Relapse
+P0682,59,5.8,14,III,AC-T,Positive,37,Lumpectomy,No Relapse
+P0683,47,4.7,6,III,CMF,Negative,12,Lumpectomy,No Relapse
+P0684,41,2.9,5,II,AC-T,Positive,84,Lumpectomy,No Relapse
+P0685,50,2.2,7,II,FEC-D,Negative,47,Mastectomy,No Relapse
+P0686,32,2.3,2,II,AC-T,Positive,70,Lumpectomy,No Relapse
+P0687,53,4.5,4,II,TC,Positive,87,Lumpectomy,Relapse
+P0688,50,4.6,9,II,FEC-D,Positive,60,Mastectomy,No Relapse
+P0689,34,1.6,3,III,FEC-D,Negative,57,Mastectomy,No Relapse
+P0690,50,5.3,14,II,FEC-D,Negative,30,Lumpectomy,No Relapse
+P0691,58,4.4,12,III,CMF,Negative,63,Lumpectomy,Relapse
+P0692,75,3.6,3,III,CMF,Negative,65,Mastectomy,Relapse
+P0693,65,3.1,3,III,FEC-D,Positive,68,Lumpectomy,No Relapse
+P0694,31,3.5,9,III,CMF,Negative,81,Mastectomy,No Relapse
+P0695,28,1.4,7,III,AC-T,Negative,60,Mastectomy,Relapse
+P0696,82,1.6,5,II,CMF,Positive,29,Lumpectomy,No Relapse
+P0697,77,1.0,2,II,CMF,Positive,68,Mastectomy,No Relapse
+P0698,74,1.3,9,II,FEC-D,Negative,80,Lumpectomy,Relapse
+P0699,69,3.0,4,II,TC,Positive,18,Lumpectomy,No Relapse
+P0700,35,3.4,5,III,TC,Negative,10,Lumpectomy,No Relapse
+P0701,53,0.6,4,II,TC,Positive,38,Mastectomy,No Relapse
+P0702,80,4.9,5,III,AC-T,Negative,72,Lumpectomy,No Relapse
+P0703,60,2.1,7,III,CMF,Negative,81,Mastectomy,No Relapse
+P0704,49,5.5,6,II,TC,Negative,65,Lumpectomy,No Relapse
+P0705,45,5.8,4,III,FEC-D,Negative,77,Lumpectomy,No Relapse
+P0706,81,1.5,9,II,TC,Negative,44,Mastectomy,Relapse
+P0707,60,3.0,5,II,TC,Positive,12,Lumpectomy,Relapse
+P0708,34,0.5,13,III,CMF,Negative,16,Lumpectomy,No Relapse
+P0709,61,3.8,3,II,CMF,Negative,36,Mastectomy,No Relapse
+P0710,33,3.8,11,III,CMF,Negative,10,Mastectomy,Relapse
+P0711,48,1.9,8,II,AC-T,Negative,89,Mastectomy,No Relapse
+P0712,59,3.6,12,II,AC-T,Negative,80,Lumpectomy,Relapse
+P0713,73,1.7,3,III,TC,Positive,53,Mastectomy,No Relapse
+P0714,59,1.4,0,II,CMF,Positive,50,Mastectomy,No Relapse
+P0715,72,4.1,6,II,TC,Negative,84,Lumpectomy,No Relapse
+P0716,60,2.3,6,II,FEC-D,Positive,51,Mastectomy,No Relapse
+P0717,42,3.7,3,III,FEC-D,Negative,42,Lumpectomy,Relapse
+P0718,73,2.9,12,II,CMF,Positive,59,Lumpectomy,No Relapse
+P0719,63,5.9,13,II,CMF,Positive,72,Mastectomy,Relapse
+P0720,56,1.3,2,II,FEC-D,Negative,46,Lumpectomy,No Relapse
+P0721,48,3.1,7,II,CMF,Positive,68,Mastectomy,Relapse
+P0722,47,4.2,4,III,AC-T,Positive,57,Mastectomy,No Relapse
+P0723,56,2.7,9,III,AC-T,Negative,14,Mastectomy,No Relapse
+P0724,61,5.9,6,II,CMF,Negative,57,Mastectomy,No Relapse
+P0725,36,4.5,3,III,FEC-D,Positive,12,Lumpectomy,No Relapse
+P0726,73,4.1,3,II,TC,Positive,56,Lumpectomy,No Relapse
+P0727,79,4.7,7,III,CMF,Positive,71,Mastectomy,Relapse
+P0728,37,5.7,13,III,CMF,Negative,23,Mastectomy,Relapse
+P0729,47,5.5,7,II,TC,Positive,72,Lumpectomy,No Relapse
+P0730,49,4.5,1,III,CMF,Positive,70,Mastectomy,Relapse
+P0731,59,4.6,13,III,TC,Positive,40,Lumpectomy,Relapse
+P0732,65,1.3,1,II,FEC-D,Negative,26,Mastectomy,No Relapse
+P0733,54,1.1,2,II,AC-T,Negative,33,Lumpectomy,No Relapse
+P0734,41,3.6,14,II,FEC-D,Negative,32,Lumpectomy,No Relapse
+P0735,73,0.6,11,III,AC-T,Negative,59,Lumpectomy,No Relapse
+P0736,44,3.2,11,III,TC,Positive,87,Mastectomy,No Relapse
+P0737,72,1.7,2,III,AC-T,Negative,88,Mastectomy,Relapse
+P0738,49,2.4,0,III,FEC-D,Positive,88,Mastectomy,No Relapse
+P0739,46,4.8,14,III,AC-T,Positive,79,Mastectomy,No Relapse
+P0740,37,5.7,13,III,TC,Positive,36,Mastectomy,No Relapse
+P0741,83,0.9,2,III,AC-T,Positive,24,Lumpectomy,Relapse
+P0742,43,3.4,5,II,CMF,Negative,59,Lumpectomy,No Relapse
+P0743,73,5.4,7,II,FEC-D,Negative,45,Lumpectomy,Relapse
+P0744,60,1.0,12,III,CMF,Negative,17,Lumpectomy,Relapse
+P0745,36,5.0,11,II,TC,Negative,88,Lumpectomy,Relapse
+P0746,65,2.5,13,III,AC-T,Negative,12,Lumpectomy,No Relapse
+P0747,43,2.3,9,II,CMF,Positive,71,Lumpectomy,No Relapse
+P0748,36,5.9,5,II,CMF,Negative,56,Mastectomy,No Relapse
+P0749,33,1.6,4,III,AC-T,Negative,86,Lumpectomy,No Relapse
+P0750,31,4.3,14,II,AC-T,Negative,70,Mastectomy,No Relapse
+P0751,52,5.0,3,II,FEC-D,Negative,41,Lumpectomy,Relapse
+P0752,38,0.7,2,II,CMF,Positive,22,Lumpectomy,Relapse
+P0753,55,4.2,12,III,CMF,Positive,10,Mastectomy,No Relapse
+P0754,76,5.7,3,II,TC,Positive,43,Lumpectomy,No Relapse
+P0755,43,1.2,13,III,FEC-D,Positive,71,Mastectomy,No Relapse
+P0756,82,5.4,6,II,TC,Positive,88,Lumpectomy,Relapse
+P0757,71,3.8,0,III,CMF,Negative,87,Mastectomy,Relapse
+P0758,40,3.9,6,III,TC,Positive,80,Lumpectomy,Relapse
+P0759,77,3.9,0,II,CMF,Positive,40,Mastectomy,No Relapse
+P0760,29,2.1,1,II,CMF,Positive,73,Mastectomy,No Relapse
+P0761,59,5.6,14,II,TC,Negative,34,Lumpectomy,No Relapse
+P0762,36,5.7,3,III,TC,Negative,47,Lumpectomy,No Relapse
+P0763,49,3.9,0,II,AC-T,Positive,23,Mastectomy,No Relapse
+P0764,76,4.8,10,II,AC-T,Negative,17,Lumpectomy,No Relapse
+P0765,83,3.9,11,II,AC-T,Negative,63,Mastectomy,Relapse
+P0766,45,3.2,10,II,CMF,Positive,11,Lumpectomy,No Relapse
+P0767,60,4.1,14,II,TC,Negative,87,Mastectomy,No Relapse
+P0768,77,3.5,10,III,FEC-D,Negative,65,Lumpectomy,Relapse
+P0769,47,3.8,8,III,CMF,Negative,70,Mastectomy,No Relapse
+P0770,40,4.8,11,II,FEC-D,Positive,31,Lumpectomy,No Relapse
+P0771,81,3.1,5,II,TC,Positive,44,Mastectomy,No Relapse
+P0772,63,0.7,12,II,CMF,Positive,25,Mastectomy,No Relapse
+P0773,69,1.4,0,III,FEC-D,Negative,59,Lumpectomy,No Relapse
+P0774,77,2.9,0,III,FEC-D,Positive,52,Lumpectomy,No Relapse
+P0775,66,4.5,5,III,AC-T,Negative,26,Mastectomy,Relapse
+P0776,82,3.8,3,III,AC-T,Negative,89,Mastectomy,Relapse
+P0777,63,4.1,3,II,AC-T,Negative,67,Mastectomy,Relapse
+P0778,38,3.1,14,III,CMF,Positive,11,Mastectomy,Relapse
+P0779,55,3.9,10,III,TC,Positive,13,Lumpectomy,No Relapse
+P0780,82,2.3,14,II,TC,Positive,48,Mastectomy,No Relapse
+P0781,29,3.1,5,III,AC-T,Positive,15,Mastectomy,Relapse
+P0782,59,4.6,14,II,AC-T,Negative,78,Mastectomy,No Relapse
+P0783,47,5.3,13,III,AC-T,Positive,78,Lumpectomy,Relapse
+P0784,53,2.9,11,II,FEC-D,Negative,29,Mastectomy,No Relapse
+P0785,67,0.7,10,II,AC-T,Positive,73,Lumpectomy,Relapse
+P0786,35,1.4,6,III,FEC-D,Positive,25,Lumpectomy,No Relapse
+P0787,42,0.6,8,II,TC,Positive,60,Lumpectomy,Relapse
+P0788,71,4.1,9,II,CMF,Negative,46,Lumpectomy,No Relapse
+P0789,36,2.3,4,II,CMF,Negative,82,Lumpectomy,No Relapse
+P0790,33,3.5,8,III,CMF,Negative,78,Lumpectomy,No Relapse
+P0791,34,3.2,3,II,CMF,Negative,51,Lumpectomy,Relapse
+P0792,82,0.9,12,II,FEC-D,Negative,66,Mastectomy,Relapse
+P0793,68,2.7,9,III,FEC-D,Positive,75,Mastectomy,Relapse
+P0794,41,1.7,1,III,AC-T,Negative,18,Lumpectomy,No Relapse
+P0795,62,2.8,2,II,FEC-D,Negative,73,Mastectomy,Relapse
+P0796,31,1.6,12,III,AC-T,Negative,31,Mastectomy,No Relapse
+P0797,70,5.1,10,III,AC-T,Negative,43,Lumpectomy,No Relapse
+P0798,37,1.5,0,III,CMF,Positive,64,Mastectomy,No Relapse
+P0799,64,5.8,13,II,FEC-D,Negative,38,Lumpectomy,No Relapse
+P0800,66,2.8,13,II,FEC-D,Positive,47,Mastectomy,Relapse
+P0801,33,5.2,5,II,AC-T,Positive,27,Lumpectomy,Relapse
+P0802,74,4.0,12,II,AC-T,Positive,80,Lumpectomy,No Relapse
+P0803,51,4.5,5,II,TC,Negative,74,Mastectomy,No Relapse
+P0804,82,4.7,0,II,TC,Positive,10,Mastectomy,Relapse
+P0805,26,3.3,10,III,AC-T,Negative,13,Lumpectomy,Relapse
+P0806,29,3.5,12,II,TC,Negative,13,Lumpectomy,No Relapse
+P0807,53,3.3,2,II,TC,Negative,36,Lumpectomy,Relapse
+P0808,61,3.7,4,III,AC-T,Negative,52,Mastectomy,No Relapse
+P0809,62,0.7,2,II,AC-T,Negative,68,Mastectomy,No Relapse
+P0810,43,2.7,9,II,FEC-D,Positive,41,Mastectomy,Relapse
+P0811,32,3.8,2,III,AC-T,Positive,42,Mastectomy,Relapse
+P0812,72,3.8,13,II,AC-T,Negative,37,Lumpectomy,Relapse
+P0813,69,4.9,9,III,CMF,Positive,64,Lumpectomy,No Relapse
+P0814,25,4.1,2,III,FEC-D,Negative,69,Lumpectomy,No Relapse
+P0815,46,6.0,4,II,FEC-D,Positive,79,Lumpectomy,No Relapse
+P0816,76,2.1,12,III,FEC-D,Positive,71,Mastectomy,No Relapse
+P0817,41,2.5,4,II,CMF,Positive,89,Lumpectomy,No Relapse
+P0818,31,2.6,3,II,AC-T,Positive,43,Lumpectomy,Relapse
+P0819,49,3.1,0,II,FEC-D,Positive,65,Mastectomy,Relapse
+P0820,69,5.1,4,II,FEC-D,Negative,22,Mastectomy,No Relapse
+P0821,28,1.8,9,III,TC,Negative,65,Lumpectomy,Relapse
+P0822,60,4.8,4,II,FEC-D,Positive,27,Mastectomy,Relapse
+P0823,30,2.7,3,II,AC-T,Negative,63,Lumpectomy,No Relapse
+P0824,84,3.8,5,II,AC-T,Positive,86,Mastectomy,No Relapse
+P0825,55,4.0,9,II,TC,Negative,52,Mastectomy,No Relapse
+P0826,43,2.6,3,II,FEC-D,Positive,48,Lumpectomy,No Relapse
+P0827,68,3.3,13,II,FEC-D,Positive,70,Mastectomy,Relapse
+P0828,78,2.8,6,III,FEC-D,Positive,51,Lumpectomy,No Relapse
+P0829,63,0.9,6,II,CMF,Negative,88,Mastectomy,Relapse
+P0830,51,2.9,1,II,FEC-D,Negative,27,Mastectomy,No Relapse
+P0831,34,1.0,2,II,AC-T,Positive,32,Mastectomy,No Relapse
+P0832,50,2.7,0,II,AC-T,Positive,63,Mastectomy,Relapse
+P0833,43,3.8,7,III,CMF,Negative,39,Mastectomy,No Relapse
+P0834,63,3.7,8,II,CMF,Negative,67,Lumpectomy,Relapse
+P0835,27,4.1,3,II,FEC-D,Negative,77,Mastectomy,No Relapse
+P0836,69,1.0,5,II,TC,Negative,76,Lumpectomy,No Relapse
+P0837,37,4.1,8,III,CMF,Negative,80,Mastectomy,No Relapse
+P0838,74,2.2,5,III,CMF,Positive,27,Lumpectomy,No Relapse
+P0839,52,2.7,13,II,FEC-D,Negative,16,Mastectomy,Relapse
+P0840,82,5.2,11,III,FEC-D,Positive,49,Lumpectomy,No Relapse
+P0841,44,0.5,11,III,CMF,Positive,79,Lumpectomy,No Relapse
+P0842,52,3.7,11,III,TC,Negative,74,Mastectomy,Relapse
+P0843,32,3.8,8,III,CMF,Negative,77,Mastectomy,No Relapse
+P0844,65,2.7,14,II,FEC-D,Positive,58,Mastectomy,No Relapse
+P0845,63,1.8,3,II,FEC-D,Negative,61,Lumpectomy,Relapse
+P0846,25,1.8,7,II,CMF,Positive,38,Lumpectomy,No Relapse
+P0847,27,5.4,8,II,TC,Negative,30,Mastectomy,Relapse
+P0848,37,2.9,3,III,CMF,Negative,87,Mastectomy,No Relapse
+P0849,52,2.3,4,II,CMF,Negative,18,Lumpectomy,Relapse
+P0850,81,3.0,13,II,FEC-D,Positive,56,Lumpectomy,No Relapse
+P0851,84,4.2,7,III,TC,Negative,85,Mastectomy,No Relapse
+P0852,73,1.3,11,II,AC-T,Positive,51,Lumpectomy,No Relapse
+P0853,49,3.0,9,II,TC,Negative,60,Mastectomy,No Relapse
+P0854,80,3.7,13,II,CMF,Positive,65,Mastectomy,No Relapse
+P0855,57,5.7,5,II,CMF,Negative,60,Mastectomy,No Relapse
+P0856,62,1.9,11,III,CMF,Positive,79,Lumpectomy,Relapse
+P0857,77,2.5,6,II,TC,Positive,29,Lumpectomy,No Relapse
+P0858,30,2.6,2,II,FEC-D,Positive,36,Lumpectomy,No Relapse
+P0859,82,3.8,6,II,CMF,Positive,47,Lumpectomy,No Relapse
+P0860,68,2.5,11,II,CMF,Positive,81,Mastectomy,No Relapse
+P0861,69,3.4,13,III,TC,Positive,74,Lumpectomy,No Relapse
+P0862,56,4.8,7,II,AC-T,Negative,63,Mastectomy,No Relapse
+P0863,69,4.4,9,II,AC-T,Positive,33,Mastectomy,No Relapse
+P0864,71,3.0,5,III,FEC-D,Positive,56,Mastectomy,Relapse
+P0865,45,5.3,14,III,FEC-D,Positive,80,Lumpectomy,No Relapse
+P0866,40,3.6,9,II,CMF,Negative,72,Mastectomy,No Relapse
+P0867,78,3.5,8,II,TC,Negative,66,Mastectomy,No Relapse
+P0868,45,0.7,12,III,CMF,Negative,64,Lumpectomy,No Relapse
+P0869,35,5.9,5,III,FEC-D,Positive,69,Mastectomy,Relapse
+P0870,84,1.2,11,II,TC,Negative,71,Lumpectomy,No Relapse
+P0871,61,1.8,8,III,TC,Negative,39,Lumpectomy,No Relapse
+P0872,60,0.8,12,II,FEC-D,Positive,31,Lumpectomy,Relapse
+P0873,59,4.0,3,II,AC-T,Positive,84,Mastectomy,No Relapse
+P0874,43,1.7,7,II,AC-T,Negative,38,Lumpectomy,Relapse
+P0875,44,1.5,10,II,TC,Positive,50,Lumpectomy,No Relapse
+P0876,81,1.0,3,III,CMF,Positive,51,Lumpectomy,Relapse
+P0877,42,1.1,1,II,AC-T,Positive,74,Lumpectomy,No Relapse
+P0878,71,3.7,9,II,CMF,Positive,40,Mastectomy,No Relapse
+P0879,65,4.3,10,III,AC-T,Negative,39,Lumpectomy,No Relapse
+P0880,73,2.7,8,II,AC-T,Positive,27,Mastectomy,No Relapse
+P0881,38,3.1,4,II,CMF,Negative,26,Lumpectomy,No Relapse
+P0882,39,4.3,3,II,FEC-D,Negative,47,Mastectomy,Relapse
+P0883,55,0.6,1,II,AC-T,Negative,23,Lumpectomy,Relapse
+P0884,25,2.3,0,II,AC-T,Negative,88,Mastectomy,No Relapse
+P0885,77,5.9,10,III,CMF,Positive,65,Lumpectomy,Relapse
+P0886,78,3.7,6,II,FEC-D,Positive,31,Mastectomy,No Relapse
+P0887,78,1.9,5,II,AC-T,Positive,76,Mastectomy,No Relapse
+P0888,27,3.4,14,III,AC-T,Negative,65,Mastectomy,No Relapse
+P0889,40,2.4,14,III,FEC-D,Negative,28,Lumpectomy,No Relapse
+P0890,47,3.4,1,II,AC-T,Negative,66,Mastectomy,Relapse
+P0891,81,1.2,7,II,FEC-D,Positive,53,Mastectomy,No Relapse
+P0892,35,1.2,10,II,FEC-D,Negative,44,Mastectomy,No Relapse
+P0893,36,1.3,3,II,CMF,Positive,10,Mastectomy,No Relapse
+P0894,34,5.7,7,II,TC,Positive,61,Lumpectomy,No Relapse
+P0895,56,4.5,14,II,FEC-D,Positive,79,Mastectomy,Relapse
+P0896,40,1.4,6,III,CMF,Positive,46,Mastectomy,No Relapse
+P0897,32,1.5,4,II,TC,Negative,74,Mastectomy,No Relapse
+P0898,62,4.5,9,III,AC-T,Positive,60,Lumpectomy,No Relapse
+P0899,36,1.4,9,II,TC,Negative,10,Mastectomy,Relapse
+P0900,48,1.8,11,III,FEC-D,Positive,30,Mastectomy,No Relapse
+P0901,52,5.8,7,III,FEC-D,Negative,62,Mastectomy,No Relapse
+P0902,77,1.9,13,III,FEC-D,Negative,25,Mastectomy,Relapse
+P0903,32,4.1,8,II,FEC-D,Positive,70,Lumpectomy,No Relapse
+P0904,82,5.9,4,II,FEC-D,Positive,63,Mastectomy,No Relapse
+P0905,52,2.6,9,II,CMF,Positive,49,Mastectomy,No Relapse
+P0906,60,0.6,4,III,FEC-D,Negative,35,Lumpectomy,No Relapse
+P0907,50,1.8,1,II,CMF,Positive,89,Lumpectomy,Relapse
+P0908,32,5.1,4,II,AC-T,Positive,74,Lumpectomy,No Relapse
+P0909,82,5.3,2,II,FEC-D,Negative,83,Mastectomy,No Relapse
+P0910,84,4.7,6,II,FEC-D,Positive,73,Lumpectomy,No Relapse
+P0911,74,1.1,9,II,TC,Negative,52,Mastectomy,No Relapse
+P0912,52,4.9,4,II,AC-T,Positive,26,Lumpectomy,No Relapse
+P0913,52,5.6,7,III,FEC-D,Negative,68,Mastectomy,Relapse
+P0914,61,3.8,0,III,FEC-D,Negative,32,Lumpectomy,No Relapse
+P0915,65,5.7,2,III,AC-T,Positive,16,Mastectomy,No Relapse
+P0916,60,5.0,2,II,CMF,Negative,53,Lumpectomy,No Relapse
+P0917,51,4.2,8,III,FEC-D,Positive,62,Mastectomy,No Relapse
+P0918,78,3.7,4,III,TC,Positive,80,Mastectomy,No Relapse
+P0919,41,2.4,11,III,FEC-D,Negative,88,Mastectomy,No Relapse
+P0920,33,1.4,8,III,TC,Positive,43,Mastectomy,Relapse
+P0921,57,3.8,12,II,TC,Negative,55,Mastectomy,No Relapse
+P0922,77,2.2,8,III,FEC-D,Negative,77,Mastectomy,No Relapse
+P0923,44,5.3,0,II,FEC-D,Negative,87,Mastectomy,No Relapse
+P0924,37,6.0,1,II,TC,Negative,87,Mastectomy,No Relapse
+P0925,52,4.6,4,II,AC-T,Negative,25,Lumpectomy,No Relapse
+P0926,72,1.0,3,III,AC-T,Negative,80,Mastectomy,No Relapse
+P0927,53,2.1,14,III,FEC-D,Negative,28,Mastectomy,No Relapse
+P0928,37,1.1,9,III,CMF,Negative,11,Lumpectomy,No Relapse
+P0929,70,4.1,8,III,AC-T,Positive,19,Mastectomy,No Relapse
+P0930,59,4.7,6,II,FEC-D,Positive,59,Lumpectomy,No Relapse
+P0931,30,5.6,5,II,AC-T,Negative,21,Mastectomy,No Relapse
+P0932,42,2.9,6,II,CMF,Positive,79,Lumpectomy,No Relapse
+P0933,75,5.5,0,II,FEC-D,Positive,31,Lumpectomy,No Relapse
+P0934,29,5.3,0,II,CMF,Positive,41,Mastectomy,No Relapse
+P0935,71,2.2,7,II,FEC-D,Positive,10,Lumpectomy,No Relapse
+P0936,49,5.3,12,II,CMF,Positive,63,Mastectomy,Relapse
+P0937,26,2.6,12,III,AC-T,Positive,67,Mastectomy,Relapse
+P0938,34,2.1,1,II,AC-T,Negative,79,Mastectomy,No Relapse
+P0939,80,4.1,11,III,CMF,Positive,27,Mastectomy,No Relapse
+P0940,54,2.3,9,III,CMF,Positive,15,Lumpectomy,No Relapse
+P0941,74,4.0,10,II,CMF,Positive,54,Mastectomy,No Relapse
+P0942,83,3.9,8,II,FEC-D,Positive,32,Lumpectomy,Relapse
+P0943,69,3.6,6,II,AC-T,Negative,32,Lumpectomy,No Relapse
+P0944,29,2.6,5,II,FEC-D,Negative,35,Mastectomy,No Relapse
+P0945,79,3.5,0,III,AC-T,Negative,86,Mastectomy,No Relapse
+P0946,80,3.8,0,II,TC,Negative,16,Mastectomy,No Relapse
+P0947,57,3.5,1,II,FEC-D,Positive,88,Mastectomy,Relapse
+P0948,78,2.9,5,II,AC-T,Negative,53,Lumpectomy,Relapse
+P0949,25,0.6,13,III,AC-T,Negative,36,Mastectomy,No Relapse
+P0950,42,3.7,5,III,FEC-D,Negative,35,Lumpectomy,No Relapse
+P0951,56,1.4,1,III,FEC-D,Negative,88,Mastectomy,No Relapse
+P0952,71,4.0,0,II,AC-T,Positive,45,Mastectomy,Relapse
+P0953,73,4.7,9,III,FEC-D,Negative,64,Mastectomy,Relapse
+P0954,35,3.3,4,III,CMF,Positive,73,Mastectomy,No Relapse
+P0955,45,3.5,4,III,FEC-D,Negative,66,Lumpectomy,No Relapse
+P0956,50,5.7,1,III,FEC-D,Positive,78,Lumpectomy,No Relapse
+P0957,49,5.2,5,II,FEC-D,Positive,70,Mastectomy,Relapse
+P0958,46,5.5,8,III,AC-T,Negative,11,Lumpectomy,No Relapse
+P0959,83,5.0,1,III,CMF,Negative,64,Lumpectomy,Relapse
+P0960,51,1.1,9,II,TC,Negative,89,Mastectomy,Relapse
+P0961,73,1.3,1,II,TC,Negative,47,Mastectomy,No Relapse
+P0962,37,3.4,2,III,CMF,Positive,89,Lumpectomy,Relapse
+P0963,57,1.9,12,II,CMF,Positive,87,Lumpectomy,Relapse
+P0964,58,3.1,6,II,CMF,Negative,38,Lumpectomy,No Relapse
+P0965,65,2.7,5,III,AC-T,Negative,35,Lumpectomy,No Relapse
+P0966,59,3.5,11,II,TC,Positive,44,Mastectomy,No Relapse
+P0967,25,4.6,7,II,CMF,Negative,88,Mastectomy,No Relapse
+P0968,45,4.4,14,II,AC-T,Positive,76,Lumpectomy,Relapse
+P0969,72,3.4,7,II,TC,Negative,38,Mastectomy,Relapse
+P0970,79,5.0,5,II,FEC-D,Positive,43,Lumpectomy,No Relapse
+P0971,30,2.9,11,II,AC-T,Positive,50,Lumpectomy,No Relapse
+P0972,52,5.4,10,III,TC,Positive,50,Mastectomy,No Relapse
+P0973,41,0.9,9,II,AC-T,Positive,32,Lumpectomy,Relapse
+P0974,29,5.8,2,III,TC,Positive,80,Lumpectomy,No Relapse
+P0975,55,4.1,2,III,TC,Negative,12,Mastectomy,Relapse
+P0976,29,2.6,14,II,FEC-D,Positive,67,Mastectomy,No Relapse
+P0977,62,1.6,0,III,AC-T,Negative,41,Lumpectomy,No Relapse
+P0978,27,3.1,6,II,CMF,Positive,40,Lumpectomy,No Relapse
+P0979,77,1.6,4,II,FEC-D,Positive,52,Mastectomy,No Relapse
+P0980,47,1.4,3,II,FEC-D,Negative,16,Lumpectomy,No Relapse
+P0981,61,3.9,9,III,TC,Negative,10,Lumpectomy,No Relapse
+P0982,77,3.4,14,II,CMF,Negative,70,Mastectomy,No Relapse
+P0983,61,4.2,3,II,AC-T,Negative,23,Mastectomy,Relapse
+P0984,34,5.6,13,III,CMF,Positive,61,Mastectomy,No Relapse
+P0985,34,3.4,3,II,CMF,Negative,15,Mastectomy,Relapse
+P0986,43,3.7,5,II,CMF,Positive,19,Mastectomy,No Relapse
+P0987,41,1.0,14,II,CMF,Negative,80,Mastectomy,No Relapse
+P0988,45,4.4,7,III,CMF,Negative,39,Lumpectomy,No Relapse
+P0989,38,2.7,7,III,TC,Positive,30,Lumpectomy,No Relapse
+P0990,33,5.9,4,II,TC,Positive,69,Mastectomy,Relapse
+P0991,70,5.0,14,II,FEC-D,Negative,83,Mastectomy,No Relapse
+P0992,25,3.4,5,II,TC,Positive,72,Lumpectomy,No Relapse
+P0993,75,1.2,3,III,FEC-D,Positive,51,Lumpectomy,No Relapse
+P0994,69,5.2,11,II,FEC-D,Positive,60,Lumpectomy,No Relapse
+P0995,37,4.9,13,II,AC-T,Positive,73,Mastectomy,No Relapse
+P0996,28,1.5,10,II,CMF,Positive,85,Mastectomy,No Relapse
+P0997,25,2.1,12,II,TC,Positive,65,Lumpectomy,Relapse
+P0998,73,4.9,8,II,AC-T,Positive,89,Mastectomy,Relapse
+P0999,64,1.5,7,II,TC,Positive,50,Mastectomy,No Relapse
+P1000,56,5.5,9,II,FEC-D,Negative,41,Mastectomy,No Relapse
